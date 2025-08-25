@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MotionCraft — Animated Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fog" aria-hidden="true"></div>
+
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true"></div>
+        MotionCraft
+      </a>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Showcase</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <a class="cta" href="#get-started">Get Started</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1 class="reveal">Design. Animate. Ship — in Minutes.</h1>
+        <p class="reveal">MotionCraft helps you launch stunning, animated landing pages with clean code and zero heavy libraries. Optimized for speed, built for creators and devs who care about polish.</p>
+        <div class="actions reveal">
+          <a class="btn primary" href="#get-started">Try the Demo</a>
+          <a class="btn" href="https://github.com/" target="_blank" rel="noreferrer">Fork on GitHub</a>
+        </div>
+      </div>
+      <div class="orbs reveal" aria-hidden="true">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" role="presentation">
+      <div class="track">
+        <span>Performance First</span>
+        <span>—</span>
+        <span>Responsive Grid</span>
+        <span>—</span>
+        <span>Vanilla HTML/CSS/JS</span>
+        <span>—</span>
+        <span>Scroll Reveal</span>
+        <span>—</span>
+        <span>Glassmorphism</span>
+        <span>—</span>
+        <span>Parallax Depth</span>
+        <span>—</span>
+        <span>Ready for GitHub Pages</span>
+      </div>
+    </div>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <h2 class="reveal" style="margin:0 0 16px">Everything you need to look world‑class</h2>
+      <p class="reveal" style="color:var(--muted); margin:0 0 22px">Built for teams that want delightful micro‑interactions, accessible markup, and code you’ll actually enjoy maintaining.</p>
+      <div class="grid features">
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <div class="icon">A</div>
+          <h3>Smooth Reveal</h3>
+          <p>Elements gently fade and slide into view. No jank, no plugins — just buttery CSS and a few lines of JS.</p>
+        </article>
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <div class="icon">B</div>
+          <h3>Subtle Parallax</h3>
+          <p>Interactive depth that reacts to cursor movement, adding life without distracting from your message.</p>
+        </article>
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <div class="icon">C</div>
+          <h3>Pure CSS Flair</h3>
+          <p>Floating orbs, fog, and glows are crafted in CSS — so you keep the wow factor and the page stays fast.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SHOWCASE -->
+    <section class="showcase">
+      <div class="phone reveal">
+        <div class="screen">
+          <div class="bubbles">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h2 class="reveal">Feels native, loads instantly</h2>
+        <p class="reveal" style="color:var(--muted)">Fully responsive layout tuned for smooth rendering on mobile and desktop. Clone, customize the copy, deploy to GitHub Pages — you’re live in minutes.</p>
+        <div class="stats">
+          <div class="stat reveal"><div class="num" data-count="98">0%</div><div class="label">Lighthouse Perf</div></div>
+          <div class="stat reveal"><div class="num" data-count="60">0+</div><div class="label">FPS Target</div></div>
+          <div class="stat reveal"><div class="num" data-count="12">0</div><div class="label">Keyframe Sets</div></div>
+          <div class="stat reveal"><div class="num" data-count="1">0</div><div class="label">Single File Start</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <h2 class="reveal" style="margin:0 0 16px">Showcase</h2>
+      <p class="reveal" style="color:var(--muted); margin:0 0 22px">Swap these tiles with your app screenshots, product shots, or portfolio work. Each tile glows on hover for a premium feel.</p>
+      <div class="grid gallery">
+        <div class="tile reveal"><div class="glow"></div></div>
+        <div class="tile reveal"><div class="glow"></div></div>
+        <div class="tile reveal"><div class="glow"></div></div>
+        <div class="tile reveal"><div class="glow"></div></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <h2 class="reveal" style="margin:0 0 16px">What creators say</h2>
+      <div class="grid testimonials">
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px">
+            <span class="avatar" aria-hidden="true"></span>
+            <div><strong>Amina</strong><div style="color:var(--muted); font-size:14px">Product Designer</div></div>
+          </div>
+          “Animations feel premium and the structure is easy to extend. Shipped a client landing in one afternoon.”
+        </article>
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px">
+            <span class="avatar" aria-hidden="true"></span>
+            <div><strong>Zain</strong><div style="color:var(--muted); font-size:14px">Frontend Dev</div></div>
+          </div>
+          “No frameworks, no fuss — just clean HTML/CSS/JS. Forked it and had it live on GitHub Pages in minutes.”
+        </article>
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px">
+            <span class="avatar" aria-hidden="true"></span>
+            <div><strong>Kashaf</strong><div style="color:var(--muted); font-size:14px">Creator</div></div>
+          </div>
+          “Exactly the vibe I wanted for my project — smooth, modern, and fast.”
+        </article>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <h2 class="reveal" style="margin:0 0 16px">Simple pricing</h2>
+      <p class="reveal" style="color:var(--muted); margin:0 0 22px">Start free and upgrade when you need more. Every plan includes lifetime updates to this template.</p>
+      <div class="grid features">
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <h3>Free</h3>
+          <p>Use the template for personal projects. Keep the footer credit.</p>
+          <ul style="color:var(--muted); line-height:1.8">
+            <li>Single‑page template</li>
+            <li>All animations</li>
+            <li>GitHub Pages ready</li>
+          </ul>
+          <a class="btn" href="#get-started">Get Free</a>
+        </article>
+        <article class="card reveal">
+          <div class="spark" aria-hidden="true"></div>
+          <h3>Pro</h3>
+          <p>Commercial use with removal of footer credit and priority support.</p>
+          <ul style="color:var(--muted); line-height:1.8">
+            <li>Unlimited projects</li>
+            <li>Priority email support</li>
+            <li>Credit removal</li>
+          </ul>
+          <a class="btn primary" href="#get-started">Upgrade</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- GET STARTED -->
+    <section id="get-started">
+      <div class="card reveal" style="display:grid; grid-template-columns:1.2fr 1fr; gap:16px; align-items:center">
+        <div>
+          <h2>Deploy to GitHub Pages</h2>
+          <ol style="color:var(--muted); line-height:1.8; margin:0">
+            <li>Create a repo named <strong>username.github.io</strong> (replace <em>username</em> with your GitHub handle).</li>
+            <li>Add this file as <strong>index.html</strong> along with <strong>style.css</strong> and <strong>script.js</strong>, then commit.</li>
+            <li>Visit <strong>https://username.github.io</strong> — your site is live.</li>
+          </ol>
+        </div>
+        <div class="phone" aria-hidden="true" style="transform:rotate(8deg)">
+          <div class="screen">
+            <div class="bubbles">
+              <div class="bubble"></div>
+              <div class="bubble"></div>
+              <div class="bubble"></div>
+              <div class="bubble"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> MotionCraft. Crafted with ♥ for the web.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
